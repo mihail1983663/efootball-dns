@@ -1,0 +1,13 @@
+# Рабочие SmartDNS для eFootball (по одному на строку: DoH https:// или IPv4)
+# Европейские (приоритет для P2P)
+https://p2p.efootballcoop.ru/dns-query
+https://api.magicinfo.art/dns-query
+https://dns.magicdns.ru/dns-query
+https://sync.bezmezhau.com/dns-query
+
+# Мосты РФ / СНГ (стабильно пробивают ТСПУ)
+https://dns.efootballcoop.ru/dns-query
+https://xbox-dns.ru/dns-query
+217.177.44.151
+185.236.10.189
+143.20.64.55
